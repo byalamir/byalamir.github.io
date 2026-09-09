@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-09-05",
+  "updated": "2026-09-09",
   "items": [
     {
       "id": "lindsay-clancy-mistrial",
@@ -49,11 +49,12 @@
       "title": "The Exception Problem",
       "collection": "writing",
       "type": "essay",
-      "status": "unpublished",
+      "status": "selected",
+      "date": "2026-09-09",
       "year": 2026,
-      "summary": "An analysis of how people recognize patterns in modern relationships while treating their own circumstances as exceptions.",
+      "summary": "Why people understand the rules of modern relationships in the abstract, then assume their own connection will somehow escape them.",
       "tags": ["relationships", "culture", "psychology", "dating"],
-      "url": null,
+      "url": "/writing/",
       "x_url": null,
       "substack_url": null
     },
