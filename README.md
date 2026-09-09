@@ -41,17 +41,20 @@ Selected essays, frameworks, criticism, and research across psychology, sociolog
 
 The homepage keeps three selected pieces as a visual preview. The full archive lives at `/writing/`, where each piece is presented as a horizontally stacked editorial card with its category/type header, title, synopsis, publication date, restrained topic tags, and only the publication destinations that actually exist for that piece.
 
-The archive header includes a quiet published-work count and open-ended year marker (`03 PUBLISHED WORKS / 2026—`). The newest published piece receives the green feature treatment and a **LATEST** label, while older pieces retain the standard archive styling. The page closes with **THE ARCHIVE CONTINUES / New work added as it is published.** rather than a newsletter or promotional CTA.
+The archive header includes a quiet published-work count and open-ended year marker (`04 PUBLISHED WORKS / 2026—`). The newest published piece receives the green feature treatment and a **LATEST** label, while older pieces retain the standard archive styling. The page closes with **THE ARCHIVE CONTINUES / New work added as it is published.** rather than a newsletter or promotional CTA.
 
-The public Writing archive is publication-led rather than platform-gated. A piece can appear once it has a public destination, and each card renders only the platforms where that piece is available. The current baseline is:
+The public Writing archive is publication-led rather than platform-gated. A piece can appear once its publication has been confirmed, and each card renders only the exact platform destinations that have been verified and registered. The current baseline is:
 
+- **The Exception Problem** — Sep 9, 2026 — published; exact platform destination URLs pending registration
 - **Don’t Let Emotion Get Ahead of the Law** — Sep 4, 2026 — X + Substack
 - **Recursive Reality Enclosure** — Aug 31, 2026 — X + Substack
 - **The “Relationship” Problem** — Aug 27, 2026 — Substack only
 
+The homepage preview is always the three newest published pieces. With the September 9 release, that preview is now **The Exception Problem**, **Don’t Let Emotion Get Ahead of the Law**, and **Recursive Reality Enclosure**. **The “Relationship” Problem** remains preserved in the full Writing archive rather than being removed.
+
 Topic tags are present now as restrained metadata, but interactive category filters are intentionally deferred until the archive is large enough that filtering solves a real navigation problem rather than adding visual clutter.
 
-Other completed or developing pieces can remain in the internal content registry without appearing publicly until their publication destinations are ready.
+Other completed or developing pieces can remain in the internal content registry without appearing publicly until publication is confirmed.
 
 ### LVRS
 R&B music, criticism, discovery, playlists, reviews, and release coverage through the wider LVRS ecosystem.
@@ -208,9 +211,11 @@ Anything that should eventually appear in site search, filters, collection pages
 
 Published Writing items include exact ISO publication dates so future chronological sorting, latest-state selection, and filtering can be derived from metadata rather than hard-coded card order.
 
-Project entries point to stable pages or anchors and store external destinations only when those destinations actually exist. ELFA now resolves to its dedicated `/projects/elfa/` foundation page and is registered with the subtitle **Elevated Luxury For All** and pronunciation **/ E-lee-fah /**. **BY ALAMIR Archive** is also registered as a first-class project so the site itself can be discovered as part of the broader body of work.
+The Exception Problem was promoted from its existing unpublished registry entry to `status: selected` on September 9, 2026, preserving the stable ID `the-exception-problem`. Its exact external destination fields remain `null` until the corresponding URLs are verified; this follows the site rule that unavailable or unverified destinations are not rendered as links.
 
-A platform destination can remain `null` when a piece is not published there. The public archive should not render a link for an unavailable destination.
+Project entries point to stable pages or anchors and store external destinations only when those destinations actually exist. ELFA resolves to its dedicated `/projects/elfa/` foundation page and is registered with the subtitle **Elevated Luxury For All** and pronunciation **/ E-lee-fah /**. **BY ALAMIR Archive** is also registered as a first-class project so the site itself can be discovered as part of the broader body of work.
+
+A platform destination can remain `null` when a piece is not published there or the exact URL has not yet been verified. The public archive should not render a link for an unavailable destination.
 
 Full source text remains in `content/`; the JSON file stays lightweight and searchable. This gives us a stable architecture for adding site-wide search later without reorganizing the repository again.
 
@@ -605,6 +610,23 @@ Commits:
 - `1328774` — Add ELFA pronunciation to brand header
 - `b258fc9` — Record ELFA pronunciation in brand foundation
 - `2c34797` — Add ELFA pronunciation metadata
+
+### 2026-09-09 — The Exception Problem publication
+- Promoted the existing `the-exception-problem` registry item from unpublished to selected published work.
+- Recorded the publication date as **September 9, 2026**.
+- Added the article to the top of `/writing/` with **LATEST** status and the green feature treatment.
+- Increased the Writing archive count from **03** to **04 PUBLISHED WORKS**.
+- Reordered the archive by publication recency and renumbered the visible archive positions from `001` through `004`.
+- Updated the homepage three-piece preview to **The Exception Problem**, **Don’t Let Emotion Get Ahead of the Law**, and **Recursive Reality Enclosure**.
+- Kept **The “Relationship” Problem** in the full Writing archive even though it rotated out of the homepage preview.
+- Used **RELATIONSHIPS / CULTURE** and **ESSAY / ANALYSIS** for the card metadata, with restrained Relationships, Psychology, and Dating topic labels.
+- Updated the synopsis to: “Why people understand the rules of modern relationships in the abstract, then assume their own connection will somehow escape them.”
+- Left `x_url` and `substack_url` unrendered rather than guessing an external link that could not be verified from the available recent-chat context. Those destinations can be added without changing the archive structure once the exact URLs are available.
+
+Commits:
+- `54853ff` — Feature The Exception Problem in selected writing
+- `657ff14` — Add The Exception Problem to writing archive
+- `a3810f9` — Promote The Exception Problem to published writing
 
 ## Maintenance convention
 
