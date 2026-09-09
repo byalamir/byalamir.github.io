@@ -45,7 +45,7 @@ The archive header includes a quiet published-work count and open-ended year mar
 
 The public Writing archive is publication-led rather than platform-gated. A piece can appear once its publication has been confirmed, and each card renders only the exact platform destinations that have been verified and registered. The current baseline is:
 
-- **The Exception Problem** — Sep 9, 2026 — published; exact platform destination URLs pending registration
+- **The Exception Problem** — Sep 9, 2026 — X + Substack
 - **Don’t Let Emotion Get Ahead of the Law** — Sep 4, 2026 — X + Substack
 - **Recursive Reality Enclosure** — Aug 31, 2026 — X + Substack
 - **The “Relationship” Problem** — Aug 27, 2026 — Substack only
@@ -211,7 +211,10 @@ Anything that should eventually appear in site search, filters, collection pages
 
 Published Writing items include exact ISO publication dates so future chronological sorting, latest-state selection, and filtering can be derived from metadata rather than hard-coded card order.
 
-The Exception Problem was promoted from its existing unpublished registry entry to `status: selected` on September 9, 2026, preserving the stable ID `the-exception-problem`. Its exact external destination fields remain `null` until the corresponding URLs are verified; this follows the site rule that unavailable or unverified destinations are not rendered as links.
+The Exception Problem was promoted from its existing unpublished registry entry to `status: selected` on September 9, 2026, preserving the stable ID `the-exception-problem`. Its verified publication destinations are now registered as:
+
+- X: `https://x.com/HopeInSeptember/status/2097735052817752143`
+- Substack: `https://alamirstmichael.substack.com/p/the-exception-problem`
 
 Project entries point to stable pages or anchors and store external destinations only when those destinations actually exist. ELFA resolves to its dedicated `/projects/elfa/` foundation page and is registered with the subtitle **Elevated Luxury For All** and pronunciation **/ E-lee-fah /**. **BY ALAMIR Archive** is also registered as a first-class project so the site itself can be discovered as part of the broader body of work.
 
@@ -621,12 +624,18 @@ Commits:
 - Kept **The “Relationship” Problem** in the full Writing archive even though it rotated out of the homepage preview.
 - Used **RELATIONSHIPS / CULTURE** and **ESSAY / ANALYSIS** for the card metadata, with restrained Relationships, Psychology, and Dating topic labels.
 - Updated the synopsis to: “Why people understand the rules of modern relationships in the abstract, then assume their own connection will somehow escape them.”
-- Left `x_url` and `substack_url` unrendered rather than guessing an external link that could not be verified from the available recent-chat context. Those destinations can be added without changing the archive structure once the exact URLs are available.
+- Added verified **Read on X ↗** and **Read on Substack ↗** destinations to the article card and stored both URLs in `data/content-index.json`.
+
+Publication destinations:
+- X: `https://x.com/HopeInSeptember/status/2097735052817752143`
+- Substack: `https://alamirstmichael.substack.com/p/the-exception-problem`
 
 Commits:
 - `54853ff` — Feature The Exception Problem in selected writing
 - `657ff14` — Add The Exception Problem to writing archive
 - `a3810f9` — Promote The Exception Problem to published writing
+- `403e247` — Add Exception Problem publication links
+- `5b0b2cb` — Register Exception Problem publication destinations
 
 ## Maintenance convention
 
