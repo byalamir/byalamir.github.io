@@ -56,10 +56,10 @@ Topic tags are present now as restrained metadata, but interactive category filt
 
 Other completed or developing pieces can remain in the internal content registry without appearing publicly until publication is confirmed.
 
-### LVRS
-R&B music, criticism, discovery, playlists, reviews, and release coverage through the wider LVRS ecosystem.
+### Saints Radio
+An independent music project and listening archive for original releases, albums, singles, and ongoing musical work.
 
-The homepage keeps LVRS lightweight rather than creating a separate page for the current playlist-first setup. Daily activity links directly to the LVRS X account, while the Apple Music playlist is linked directly from the LVRS section.
+The homepage introduces Saints Radio as one of the BY ALAMIR creative projects and links directly to the rebuilt listening experience at https://byalamir.github.io/SaintsRadio/. The dedicated Saints Radio site and its source repository remain separate from the BY ALAMIR editorial archive.
 
 ### Projects
 The homepage keeps a three-item project preview, while the full registry lives at `/projects/`.
@@ -76,7 +76,7 @@ The Projects page uses the same archival rhythm as Writing without duplicating t
 
 The current registry contains:
 
-- **LVRS Radio** — Active — Music / Editorial — X + Apple Music
+- **Saints Radio** — Active — Music / Independent releases — https://byalamir.github.io/SaintsRadio/
 - **ELFA** — In Development — Fashion / Design — dedicated portfolio page at `/projects/elfa/`
 - **BY ALAMIR Archive** — Active — Publishing / Web — public source on GitHub
 
@@ -185,7 +185,7 @@ Source material is organized by discipline:
 
 - `content/writing/` — essays, criticism, commentary, and general long-form writing
 - `content/research/` — psychology, sociology, frameworks, papers, and research-led work
-- `content/lvrs/` — LVRS Radio R&B editorials, playlists, reviews, discovery, and release coverage
+- `content/saints-radio/` — LVRS Radio R&B editorials, playlists, reviews, discovery, and release coverage
 - `content/elfa/` — ELFA garment concepts, collections, materials, identity, product development, and brand-foundation notes
 - `content/projects/` — multidisciplinary work and projects that cross collections
 
@@ -308,7 +308,7 @@ The displayed lifetime count begins with the installation of this counter on **2
 ### 2026-09-04 — Project foundation
 - Created the repository and initial GitHub Pages site.
 - Established the site as a personal archive / portfolio.
-- Added the core sections: Writing, LVRS, Projects, and About.
+- Added the core sections: Writing, Saints Radio, Projects, and About.
 - Built the first static HTML/CSS version.
 
 Commits:
