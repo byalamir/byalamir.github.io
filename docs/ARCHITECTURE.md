@@ -20,7 +20,7 @@ Keep the root minimal:
 
 `assets/icons/` contains browser and platform icons.
 
-`assets/images/` contains visual assets. Organize images by use or collection when volume grows, for example `hero/`, `lvrs/`, `elfa/`, and `research/`.
+`assets/images/` contains visual assets. Organize images by use or collection when volume grows, for example `hero/`, `saints-radio/`, `elfa/`, and `research/`.
 
 ## Content
 
