@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-09-09",
+  "updated": "2026-12-10",
   "items": [
     {
       "id": "lindsay-clancy-mistrial",
@@ -11,7 +11,13 @@
       "date": "2026-09-04",
       "year": 2026,
       "summary": "A legal and psychological analysis of why the Lindsay Clancy mistrial makes procedural sense despite the emotional weight of the case.",
-      "tags": ["law", "psychology", "Lindsay Clancy", "mistrial", "legal process"],
+      "tags": [
+        "law",
+        "psychology",
+        "Lindsay Clancy",
+        "mistrial",
+        "legal process"
+      ],
       "url": "/writing/",
       "x_url": "https://x.com/HopeInSeptember/status/2095920047420043598",
       "substack_url": "https://alamirstmichael.substack.com/p/dont-let-emotion-get-ahead-of-the?r=8yeug7"
@@ -25,7 +31,13 @@
       "date": "2026-08-31",
       "year": 2026,
       "summary": "A framework for how fragmented information environments can produce self-reinforcing interpretations of reality.",
-      "tags": ["psychology", "sociology", "media", "information environments", "reality distortion"],
+      "tags": [
+        "psychology",
+        "sociology",
+        "media",
+        "information environments",
+        "reality distortion"
+      ],
       "url": "/writing/",
       "x_url": "https://x.com/HopeInSeptember/status/2094484690052759830",
       "substack_url": "https://alamirstmichael.substack.com/p/recursive-reality-enclosure-a-sociotechnical?r=8yeug7"
@@ -39,7 +51,13 @@
       "date": "2026-08-27",
       "year": 2026,
       "summary": "An analysis of relationship ambiguity, modern dating labels, and the gendered expectations that shape how people define romantic connections.",
-      "tags": ["relationships", "culture", "dating", "gender", "ambiguity"],
+      "tags": [
+        "relationships",
+        "culture",
+        "dating",
+        "gender",
+        "ambiguity"
+      ],
       "url": "/writing/",
       "x_url": null,
       "substack_url": "https://alamirstmichael.substack.com/p/the-relationship-problem-relationship?r=8yeug7"
@@ -53,7 +71,12 @@
       "date": "2026-09-09",
       "year": 2026,
       "summary": "Why people understand the rules of modern relationships in the abstract, then assume their own connection will somehow escape them.",
-      "tags": ["relationships", "culture", "psychology", "dating"],
+      "tags": [
+        "relationships",
+        "culture",
+        "psychology",
+        "dating"
+      ],
       "url": "/writing/",
       "x_url": "https://x.com/HopeInSeptember/status/2097735052817752143",
       "substack_url": "https://alamirstmichael.substack.com/p/the-exception-problem"
@@ -66,23 +89,35 @@
       "status": "unpublished",
       "year": 2026,
       "summary": "An examination of how moral language can function as punishment, status signaling, and a response to low perceived agency.",
-      "tags": ["psychology", "culture", "morality", "punishment", "agency"],
+      "tags": [
+        "psychology",
+        "culture",
+        "morality",
+        "punishment",
+        "agency"
+      ],
       "url": null,
       "x_url": null,
       "substack_url": null
     },
     {
-      "id": "lvrs-radio",
-      "title": "LVRS Radio",
-      "collection": "lvrs",
+      "id": "saints-radio",
+      "title": "Saints Radio",
+      "collection": "saints-radio",
       "type": "project",
       "status": "active",
       "year": 2026,
-      "summary": "R&B discovery, playlists, reviews, release coverage, and editorial work.",
-      "tags": ["R&B", "music", "editorial", "discovery", "playlists", "reviews"],
-      "url": "/projects/#lvrs-radio",
-      "x_url": "https://x.com/HopeInSeptember",
-      "apple_music_url": "https://music.apple.com/us/playlist/lvrs-radio/pl.u-zPyLl9LCeoMlRWa"
+      "summary": "An independent music project and listening archive for original releases, albums, singles, and ongoing musical work.",
+      "tags": [
+        "music",
+        "original releases",
+        "albums",
+        "singles",
+        "listening archive"
+      ],
+      "url": "/projects/#saints-radio",
+      "website_url": "https://byalamir.github.io/SaintsRadio/",
+      "github_url": "https://github.com/byalamir/SaintsRadio"
     },
     {
       "id": "elfa-fashion",
@@ -94,7 +129,15 @@
       "status": "in-development",
       "year": 2026,
       "summary": "A developing fashion project centered on garments, materials, proportion, construction, and visual identity.",
-      "tags": ["fashion", "design", "garments", "materials", "construction", "identity", "ELFA"],
+      "tags": [
+        "fashion",
+        "design",
+        "garments",
+        "materials",
+        "construction",
+        "identity",
+        "ELFA"
+      ],
       "url": "/projects/elfa/"
     },
     {
@@ -105,7 +148,13 @@
       "status": "active",
       "year": 2026,
       "summary": "An independent web archive organizing writing, research, music, design, and cultural work outside any single publishing platform.",
-      "tags": ["archive", "publishing", "web", "research", "design"],
+      "tags": [
+        "archive",
+        "publishing",
+        "web",
+        "research",
+        "design"
+      ],
       "url": "/projects/#byalamir-archive",
       "github_url": "https://github.com/byalamir/byalamir.github.io"
     }
