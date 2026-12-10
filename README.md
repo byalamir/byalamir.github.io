@@ -674,3 +674,11 @@ This keeps the Git history, source archive, site discovery layer, and human-read
 - Public visit-counter service: CounterAPI.com
 - No framework or build system required
 - Main branch deploys directly to the public site
+
+
+### 2026-12-10 — Saints Radio replaces LVRS Radio
+- Retired the LVRS identity from the public BY ALAMIR homepage and project registry.
+- Replaced the homepage music feature, navigation labels, and project registry entry with Saints Radio.
+- Linked the project directly to the rebuilt Saints Radio experience and its GitHub repository.
+- Updated the content discovery registry and moved the source-material collection from `content/lvrs/` to `content/saints-radio/`.
+- Preserved the existing BY ALAMIR editorial design and unrelated project identities.
