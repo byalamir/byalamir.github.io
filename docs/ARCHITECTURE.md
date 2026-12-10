@@ -28,7 +28,7 @@ Every substantial body of work should have one stable slug and live in the colle
 
 - `content/writing/`
 - `content/research/`
-- `content/lvrs/`
+- `content/saints-radio/`
 - `content/elfa/`
 - `content/projects/`
 
